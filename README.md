@@ -23,4 +23,10 @@ A topic-wise portfolio of data structures and algorithms practice in Java, focus
 
 ## Progress
 
-Solutions will be added as they are completed. This repository starts with no solved problems recorded.
+**Solutions recorded: 1**
+
+| Problem | Topic | Approach | Expected Time | Space |
+| --- | --- | --- | --- | --- |
+| [217. Contains Duplicate](Arrays-and-Hashing/0217-Contains-Duplicate/ContainsDuplicate.java) | Arrays and Hashing | HashSet | O(n) | O(n) |
+
+Solutions are recorded after practice and review; LeetCode acceptance is not claimed unless confirmed.
