@@ -23,11 +23,12 @@ A topic-wise portfolio of data structures and algorithms practice in Java, focus
 
 ## Progress
 
-**Solutions recorded: 2**
+**Solutions recorded: 3**
 
 | Problem | Topic | Approach | Expected Time | Space |
 | --- | --- | --- | --- | --- |
 | [217. Contains Duplicate](Arrays-and-Hashing/0217-Contains-Duplicate/ContainsDuplicate.java) | Arrays and Hashing | HashSet | O(n) | O(n) |
 | [169. Majority Element](Arrays-and-Hashing/0169-Majority-Element/MajorityElement.java) | Arrays and Hashing | Boyer–Moore Voting | O(n) | O(1) |
+| [347. Top K Frequent Elements](Arrays-and-Hashing/0347-Top-K-Frequent-Elements/TopKFrequentElements.java) | Arrays and Hashing | HashMap + Buckets | O(n) | O(n) |
 
 Solutions are recorded after practice and review; LeetCode acceptance is not claimed unless confirmed.
