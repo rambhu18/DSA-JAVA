@@ -23,10 +23,11 @@ A topic-wise portfolio of data structures and algorithms practice in Java, focus
 
 ## Progress
 
-**Solutions recorded: 1**
+**Solutions recorded: 2**
 
 | Problem | Topic | Approach | Expected Time | Space |
 | --- | --- | --- | --- | --- |
 | [217. Contains Duplicate](Arrays-and-Hashing/0217-Contains-Duplicate/ContainsDuplicate.java) | Arrays and Hashing | HashSet | O(n) | O(n) |
+| [169. Majority Element](Arrays-and-Hashing/0169-Majority-Element/MajorityElement.java) | Arrays and Hashing | Boyer–Moore Voting | O(n) | O(1) |
 
 Solutions are recorded after practice and review; LeetCode acceptance is not claimed unless confirmed.
